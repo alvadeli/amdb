@@ -1,0 +1,70 @@
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# NuGet Packages
+*.nupkg
+packages/
+
+# Visual Studio cache and temp files
+*.tmp
+*.tmpproj
+*.bak
+*.cache
+
+# Rider-specific files
+.idea/
+*.iml
+
+# ReSharper files
+_ReSharper*/
+*.resharper
+*.DotSettings.user
+
+# Test Results
+[Tt]est[Rr]esult*
+
+# Build Configuration
+*.local
+
+# Local History for Visual Studio
+.localhistory/
+
+# Windows file system
+[Dd]esktop.ini
+[Tt]humbs.db
+
+# macOS file system
+.DS_Store
+
+# Linux file system
+*~
+
+# JetBrains Rider
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Environment files
+.env
+.env.local
+.env.*.local
